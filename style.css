@@ -1,0 +1,832 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ul {
+    list-style: none;
+}
+
+.regular {
+    position: relative;
+}
+
+.regular배경 {
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+.regular배경 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.regular배경 img:hover {
+    transform: scale(1.1);
+}
+
+
+.regular-1 img,
+.regular-2 img,
+.regular-3 img,
+.regular-4 img,
+.regular-5 img,
+.regular-6 img,
+.regular-7 img,
+.regular-8 img,
+.regular-9 img,
+.regular-10 img,
+.regular-11 img,
+.regular2-1 img,
+.regular2-2 img,
+.regular2-3 img,
+.regular2-4 img,
+.regular2-5 img,
+.regular2-6 img,
+.regular2-7 img,
+.regular2-8 img,
+.regular2-9 img,
+.regular2-10 img,
+.regular2-11 img, 
+.regular2-12 img,
+.regular2-13 img,
+.regular2-14 img,
+.regular2-15 img,
+.regular2-16 img,
+.regular2-17 img,
+.regular2-18 img,
+.regular2-19 img,
+.regular2-20 img,
+.regular2-21 img, 
+.regular2-22 img {
+    width: 5vw;
+    height: 10vh;
+    object-fit: cover;
+}
+.regular-1 {
+    top: 10vh;
+    left: 5vw;
+    z-index: 2;
+    position: absolute;
+}
+.regular-2 {
+    top: 10vh;
+    left: 15vw;
+    z-index: 2;
+    position: absolute;
+}
+
+.regular-3 {
+    top: 20vh;
+    left: 20vw;
+    z-index: 2;
+    position: absolute;
+}
+.regular-4 {
+    top: 20vh;
+    left: 45vw;
+    z-index: 2;
+    position: absolute;
+}
+.regular-5 {
+    top: 20vh;
+    right: 5vw;
+    z-index: 2;
+    position: absolute;
+}
+.regular-6 {
+    top: 40vh;
+    left: 0vw;
+    z-index: 2;
+    position: absolute;
+}
+.regular-7 {
+    top: 50vh;
+    left: 5vw;
+    z-index: 2;
+    position: absolute;
+}
+.regular-8 {
+    top: 60vh;
+    left: 0vw;
+    z-index: 2;
+    position: absolute;
+}
+.regular-9 {
+    top: 80vh;
+    left: 55vw;
+    z-index: 2;
+    position: absolute;
+}
+.regular-10 {
+    top:90vh;
+    left: 0vw;
+    z-index: 2;
+    position: absolute;
+}
+.regular-11 {
+    top: 90vh;
+    left: 45vw;
+    z-index: 2;
+    position: absolute;
+}
+
+.regular2-1 {
+    top: 0vh;
+    left: 5vw;
+    z-index: 2;
+    position: absolute;
+}
+
+.regular2-2 {
+    top: 0vh;
+    left: 15vw;
+    z-index: 2;
+    position: absolute;
+}
+.regular2-3 {
+    top: 10vh;
+    left: 0vw;
+    z-index: 2;
+    position: absolute;
+}
+.regular2-4 {
+    top: 10vh;
+    left: 10vw;
+    z-index: 2;
+    position: absolute;
+}
+.regular2-5 {
+    top: 10vh;
+    left: 30vw;
+    z-index: 2;
+    position: absolute;
+}
+.regular2-6 {
+    top: 10vh;
+    right: 5vw;
+    z-index: 2;
+    position: absolute;
+}
+.regular2-7 {
+    top: 20vh;
+    left: 5vw;
+    z-index: 2;
+    position: absolute;
+}
+.regular2-8 {
+    top: 20vh;
+    left: 15vw;
+    z-index: 2;
+    position: absolute;
+}
+.regular2-9 {
+    top: 20vh;
+    left: 25vw;
+    z-index: 2;
+    position: absolute;
+}
+.regular2-10 {
+    top: 20vh;
+    right: 0vw;
+    z-index: 2;
+    position: absolute;
+}
+.regular2-11 {
+    top: 30vh;
+    left: 10vw;
+    z-index: 2;
+    position: absolute;
+}
+.regular2-12 {
+    top: 30vh;
+    left: 20vw;
+    z-index: 2;
+    position: absolute;
+}
+.regular2-13 {
+    top: 40vh;
+    left: 5vw;
+    z-index: 2;
+    position: absolute;
+}
+.regular2-14 {
+    top: 50vh;
+    left: 0vw;
+    z-index: 2;
+    position: absolute;
+}
+.regular2-15 {
+    top: 50vh;
+    left: 10vw;
+    z-index: 2;
+    position: absolute;
+}
+.regular2-16 {
+    top: 50vh;
+    left: 50vw;
+    z-index: 2;
+    position: absolute;
+}
+.regular2-17 {
+    top: 60vh;
+    left: 15vw;
+    z-index: 2;
+    position: absolute;
+}
+.regular2-18 {
+    top: 60vh;
+    right: 0vw;
+    z-index: 2;
+    position: absolute;
+}
+.regular2-19 {
+    top: 80vh;
+    left: 0vw;
+    z-index: 2;
+    position: absolute;
+}
+.regular2-20 {
+    top: 80vh;
+    left: 50vw;
+    z-index: 2;
+    position: absolute;
+}
+.regular2-21 {
+    top: 90vh;
+    left: 5vw;
+    z-index: 2;
+    position: absolute;
+}
+.regular2-22 {
+    top: 90vh;
+    left: 55vw;
+    z-index: 2;
+    position: absolute;
+}
+
+
+.flat {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    padding: 20 40vw;
+    gap: 10px;
+}
+
+.flat배경 {
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+.flat배경 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    transition: transform 0.3s;
+}
+
+.flat배경 img:hover {
+    transform: scale(1.1);
+}
+
+.flat1 {
+    z-index: 1;
+    position: absolute;
+    top: 40vh;
+    left: 26vw;
+}
+
+.flat2 {
+    z-index: 1;
+    position: absolute;
+    top: 40vh;
+    left: 38vw;
+}
+.flat3 {
+    z-index: 1;
+    position: absolute;
+    top: 40vh;
+    left: 50vw;
+}
+.flat4 {
+    z-index: 1;
+    position: absolute;
+    top: 40vh;
+    left: 62vw;
+}
+
+.flat1 img,
+.flat2 img,
+.flat3 img,
+.flat4 img {
+    width: 12vw;
+    height: 12vw;
+}
+
+
+
+.soft2 {
+    top: 10vh;
+    right: 10vw;
+    z-index: 2;
+    position: absolute;
+}
+.soft2 img {
+    width: 40vw;
+    height: 80vh;
+    object-fit: cover;
+}
+
+.soft3 {
+    top: 28vh;
+    left: 20vw;
+    z-index: 3;
+    position: absolute;
+}
+.soft3 img {
+    width: 30vw;
+    height: 45vh;
+    object-fit: cover;
+}
+
+.soft1 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    
+}
+.soft1 {
+    width: 50vw;
+    height: 100vh;
+    object-fit: cover;
+    position: absolute;
+    top: 0vh;
+    left: 0vw;
+    z-index: 1;
+}
+.wall1 {
+    width: 50vw;
+    height: 100vh;
+    object-fit: cover;
+    position: absolute;
+    top: 0vh;
+    left: 50vw;
+    z-index: 1;
+    
+}
+.wall1 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+}
+
+.wall2 {
+    top: 10vh;
+    left: 10vw;
+    z-index: 2;
+    position: absolute;
+}
+.wall2 img {
+    width: 40vw;
+    height: 80vh;
+    object-fit: cover;
+}
+
+.wall3 {
+    top: 28vh;
+    right: 20vw;
+    z-index: 3;
+    position: absolute;
+}
+.wall3 img {
+    width: 30vw;
+    height: 45vh;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.wall3 img:hover {
+    transform: scale(1.1);
+}
+
+.smooth2 {
+    top: 10vh;
+    left: 10vw;
+    z-index: 2;
+    position: absolute;
+}
+.smooth2 img {
+    width: 40vw;
+    height: 80vh;
+    object-fit: cover;
+}
+
+.smooth3 {
+    top: 28vh;
+    left: 20vw;
+    z-index: 3;
+    position: absolute;
+}
+.smooth3 img {
+    width: 30vw;
+    height: 45vh;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+.smooth3 img:hover {
+    transform: scale(1.1);
+}
+
+.smooth1 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.smooth1 {
+    width: 50vw;
+    height: 100vh;
+    object-fit: cover;
+    position: fixed;
+    top: 0vh;
+    left: 0vw;
+    z-index: 1;
+    margin: 0;
+    padding: 0;
+}
+.smooth1 li {
+    width: 100%;
+    height: 100%;
+}
+.bumpy1 {
+    width: 50vw;
+    height: 150%;
+    object-fit: cover;
+    position: fixed;
+    top: 0vh;
+    left: 50vw;
+    z-index: 1;
+    margin: 0;
+    padding: 0;
+}
+.bumpy1 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.bumpy1 li {
+    width: 100%;
+    height: 100%;
+}
+
+.bumpy2 {
+    top: 10vh;
+    right: 10vw;
+    z-index: 2;
+    position: absolute;
+}
+.bumpy2 img {
+    width: 40vw;
+    height: 80vh;
+    object-fit: cover;
+}
+
+.bumpy3 {
+    top: 28vh;
+    right: 20vw;
+    z-index: 3;
+    position: absolute;
+}
+.bumpy3 img {
+    width: 30vw;
+    height: 45vh;
+    object-fit: cover;
+   
+}
+
+
+.irregular1 {
+    width: 50vw;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    right: 50vw;
+    z-index: 1;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.irregular1 li {
+    width: 100%;
+    height: 100%;
+}
+
+.irregular1 img {
+    display: block;
+    width: 100%;
+    height: 100vh;
+    object-fit: fill;
+}
+
+.dot2 {
+    width: 50vw;
+    height: 100%;
+    object-fit: cover;
+    position: fixed;
+    top: 0vh;
+    left: 50vw;
+    z-index: 1;
+    margin: 0;
+    padding: 0;
+}
+.dot2 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.dot2 li {
+    width: 100%;
+    height: 100%;
+}
+.dot-1 img,
+.dot-2 img,
+.dot-3 img,
+.dot-4 img,
+.dot-5 img,
+.dot-6 img {
+    width: 16.67vw;
+    height: 25vh;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.dot-1 {
+    top: 0vh;
+    left: 0vw;
+    z-index: 2;
+    position: absolute;
+}
+
+.dot-2 {
+    top: 0vh;
+    left: 33.34vw;
+    z-index: 2;
+    position: absolute;
+}
+
+.dot-3 {
+    top: 25vh;
+    left: 16.67vw;
+    z-index: 2;
+    position: absolute;
+}
+
+.dot-4 {
+    top: 50vh;
+    left: 0vw;
+    z-index: 2;
+    position: absolute;
+}
+
+.dot-5 {
+    top: 50vh;
+    left: 33.34vw;
+    z-index: 2;
+    position: absolute;
+}
+
+.dot-6 {
+    top: 75vh;
+    left: 16.67vw;
+    z-index: 2;
+    position: absolute;
+}
+
+.irregular-1 img,
+.irregular-2 img,
+.irregular-3 img,
+.irregular-4 img,
+.irregular-5 img,
+.irregular-6 img {
+    width: 16.67vw;
+    height: 25vh;
+    object-fit: cover;
+
+}
+.dot-1 img:hover,
+.dot-2 img:hover,
+.dot-3 img:hover,
+.dot-4 img:hover,
+.dot-5 img:hover,
+.dot-6 img:hover {
+    transform: scale(1.1);
+}
+
+.irregular-1 {
+    top: 0vh;
+    right: 0vw;
+    z-index: 2;
+    position: absolute;
+}
+
+.irregular-2 {
+    top: 0vh;
+    right: 33.34vw;
+    z-index: 2;
+    position: absolute;
+}
+
+.irregular-3 {
+    top: 25vh;
+    right: 16.67vw;
+    z-index: 2;
+    position: absolute;
+}
+
+.irregular-4 {
+    top: 50vh;
+    right: 0vw;
+    z-index: 2;
+    position: absolute;
+}
+
+.irregular-5 {
+    top: 50vh;
+    right: 33.34vw;
+    z-index: 2;
+    position: absolute;
+}
+
+.irregular-6 {
+    top: 75vh;
+    right: 16.67vw;
+    z-index: 2;
+    position: absolute;
+}
+
+
+
+.f1 img,
+.f2 img,
+.f3 img,
+.f4 img,
+.f5 img,
+.p1 img,
+.p2 img,
+.p3 img,
+.p4 img,
+.p5 img {
+    width: 10vw;
+    height: 100vh;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+
+.f1 {
+    top: 0vh;
+    left: 0vw;
+    position: absolute;
+}
+
+.f2 {
+    top: 0vh;
+    left: 20vw;
+    position: absolute;
+}
+
+.f3 {
+    top: 0vh;
+    left: 40vw;
+    position: absolute;
+}
+
+
+.f4 {
+    top: 0vh;
+    left: 60vw;
+    position: absolute;
+}
+.f5 {
+    top: 0vh;
+    left: 80vw;
+    position: absolute;
+}
+
+.f1 img:hover,
+.f2 img:hover,
+.f3 img:hover,
+.f4 img:hover,
+.f5 img:hover {
+    transform: scale(1.1);
+}
+
+
+.p1 {
+    top: 0vh;
+    left: 10vw;
+    position: absolute;
+}
+
+.p2 {
+    top: 0vh;
+    left: 30vw;
+    position: absolute;
+}
+
+.p3 {
+    top: 0vh;
+    left: 50vw;
+    position: absolute;
+}
+.p4 {
+    top: 0vh;
+    left: 70vw;
+    position: absolute;
+}
+.p5 {
+    top: 0vh;
+    left: 90vw;
+    position: absolute;
+}
+
+
+ 
+.iron img,
+.cloth1 img {
+    width: 50vw;
+    height: 40vh;
+    object-fit: cover;
+}
+.cloth1 {
+    top: 30vh;
+    left: 0vw;
+    z-index: 2;
+    position: absolute;
+}
+.iron {
+    top: 30vh;
+    right: 0vw;
+    z-index: 2;
+    position: absolute;
+}
+
+.검 img,
+.흰 img {
+    width: 12vw;
+    height: 20vh;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+.검 img:hover,
+.흰 img:hover {
+    transform: scale(1.1);
+}
+.검 {
+    top: 40vh;
+    left: 38vw;
+    position: absolute;
+}
+.흰 {
+    top: 40vh;
+    left: 50vw;
+    position: absolute;
+}
+
+.배경5 {
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+.배경5 img {
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+    position: absolute;
+}
+
+
